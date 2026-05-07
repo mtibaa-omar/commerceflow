@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnpm-store/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# NestJS / Node build output
+dist/
+build/
+
+# Turbo
+.turbo/
+
+# Prisma
+packages/db/prisma/dev.db
+packages/db/prisma/dev.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing / coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Local uploads / generated files
+uploads/
+tmp/
+temp/
+
+# Generated exports
+exports/
+generated/
+*.pdf
+*.xlsx
+*.csv
+
+# Docker
+docker-data/
+
+# Misc
+.cache/
+.parcel-cache
+
+docs/
